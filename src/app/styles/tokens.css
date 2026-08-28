@@ -1,0 +1,333 @@
+:root {
+  --color-primary: #127226;
+  --color-primary-dark: #1b742c;
+  --color-primary-light: #1e7e34;
+  --color-bg-white: #ffffff;
+  --color-bg-curated: #f5f5f5;
+  --color-bg-visit: #f0f8ff;
+  --color-nav-pill: rgba(0, 0, 0, 0.55);
+  --color-bg-light: #f5f5f5;
+  --color-bg-gray: #f2f2f2;
+  --color-bg-mint: #f4f9f4;
+  --color-bg-cream: #fdfbf7;
+  --color-testimonial: #1b8135;
+  --color-card-blue: #f0f8ff;
+  --color-text: #000000;
+  --color-text-muted: #666666;
+  --color-text-light: #999999;
+  --color-border: #e0e0e0;
+  --color-dark: #1a1a1a;
+  --color-logo-green: #2e7d32;
+  --color-logo-red: #8b3a3a;
+  --color-logo-orange: #e65100;
+  --color-logo-blue: #1565c0;
+  --color-testimonial-peach: #fdebd0;
+  --color-testimonial-yellow: #fef9e7;
+  --color-testimonial-blue: #d6eaf8;
+  --color-icon-green-bg: #dcfce7;
+  --color-icon-orange-bg: #ffedd5;
+  --color-icon-yellow-bg: #fef9c3;
+  --color-icon-blue-bg: #dbeafe;
+  --radius-card: 28px;
+  --radius-card-sm: 16px;
+  /* About gallery — tight top corners, large bottom corners (383×257 frame) */
+  --radius-about-top: 8px;
+  --radius-about-bottom: 48px;
+  --about-image-aspect: 383 / 257;
+  --about-gallery-gap: 1.5rem;
+  --radius-pill: 9999px;
+  --see-all-circle-size: 4.375rem;
+  --max-width: 1400px;
+  --section-padding-x: 24px;
+  --section-padding-y: 48px;
+  --font-sans: 'PP Mori', system-ui, sans-serif;
+  --font-serif: 'PP Editorial New', Georgia, serif;
+  /* About section — Figma: PP Mori 72/82, PP Editorial New 76/82 */
+  --about-heading-sans-size: 4.5rem;
+  --about-heading-serif-size: 4.75rem;
+  --about-heading-line-height: 5.125rem;
+  --about-body-size: 1.0625rem;
+  --about-body-offset-top: var(--about-heading-line-height);
+  --about-cta-height: 3.125rem;
+  --about-cta-padding-x: 1.5625rem;
+  /* About stats row — Figma 1280px reference */
+  --about-stat-value-size: 3.5rem;
+  --about-stat-label-size: 1.25rem;
+  --about-stat-gap: 0.5rem;
+  --about-stat-block-height: calc(var(--about-stat-value-size) + var(--about-stat-gap) + var(--about-stat-label-size));
+  --about-stat-row-gap: 3rem;
+  --about-stat-row-padding: 1.5rem;
+  /* Curated section — Figma: PP Mori 72/58, PP Editorial New 76/58 */
+  --curated-heading-sans-size: 4.5rem;
+  --curated-heading-sans-line-height: 3.625rem;
+  --curated-heading-serif-size: 4.75rem;
+  --curated-heading-serif-line-height: 3.625rem;
+  --curated-heading-max-width: 33.5625rem;
+  /* Figma stacks on full text box when font-size > line-height */
+  --curated-heading-line-gap: calc(var(--curated-heading-sans-size) - var(--curated-heading-sans-line-height));
+  --curated-body-size: 1rem;
+  --curated-body-line-height: 1.625rem;
+  --curated-body-max-width: 32.0625rem;
+  --hero-height: 832px;
+  --design-width: 80rem;
+  /* Figma reference 1280px */
+  /* Logo — Figma 344×100 at 1280px */
+  --logo-aspect: 3.44;
+  --logo-width: clamp(8rem, 26.875vw, 21.5rem);
+  --logo-height: calc(var(--logo-width) / var(--logo-aspect));
+  --header-bar-height: var(--logo-height);
+  --header-padding-top: 0;
+  /* Next widget — Figma 350×124 at 1280px */
+  --hero-next-aspect: 2.823;
+  --hero-next-width: clamp(14rem, 27.34vw, 21.875rem);
+  --hero-next-height: calc(var(--hero-next-width) / var(--hero-next-aspect));
+  --hero-next-offset-bottom: clamp(1rem, 2.5vh, 2rem);
+  /* Header — responsive nav */
+  --nav-pill-height: 3.125rem;
+  --nav-home-size: 2.5rem;
+  --nav-link-font-size: 0.875rem;
+  --nav-link-font-weight: 400;
+  --nav-text-optical-shift: 0.0625rem;
+  --nav-book-btn-height: var(--nav-pill-height);
+  --nav-book-btn-padding-x: 1rem;
+  --nav-actions-gap: 0;
+  /* Nav glass — iOS-style frosted pill */
+  --nav-glass-bg: rgba(255, 255, 255, 0.1);
+  --nav-glass-bg-fallback: rgba(28, 28, 30, 0.72);
+  --nav-glass-blur: 40px;
+  --nav-glass-saturate: 180%;
+  --nav-glass-border: rgba(255, 255, 255, 0.22);
+  --nav-glass-shadow: 0 4px 24px rgba(0, 0, 0, 0.18);
+  --nav-glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.28);
+  --nav-home-bg: rgba(255, 255, 255, 0.92);
+  --nav-home-shadow: inset 0 0.5px 0 rgba(255, 255, 255, 0.8);
+  --nav-link-hover-bg: rgba(255, 255, 255, 0.14);
+  --nav-link-color: #ffffff;
+  --nav-menu-btn-color: #ffffff;
+  --header-bg: transparent;
+  --header-shadow: none;
+  /* Hero copy — Figma 1281×832 */
+  --hero-title-size: 4.5rem;
+  --hero-title-line-height: 5.625rem;
+  --hero-subtitle-size: 4.75rem;
+  --hero-description-size: 1rem;
+  --hero-description-line-height: 1.5rem;
+  --hero-description-max-width: 27.25rem;
+  --hero-copy-max-width: 37.25rem;
+  --hero-copy-gap: clamp(1.5rem, min(8vh, 4rem), 4rem);
+  --hero-copy-offset-top: calc(var(--header-padding-top) + var(--header-bar-height) + var(--hero-copy-gap));
+  --hero-slide-duration: 7000ms;
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --about-image-hover-scale: 1.08;
+  --about-image-hover-duration: 1.25s;
+  --curated-hover-scale: 1.14;
+  --curated-hover-duration: 1.25s;
+  --curated-card-emu-width: 141.27px;
+  --curated-card-emu-height: 168px;
+  --curated-card-emu-radius: 8px;
+  --curated-card-cockatoo-width: 103.72px;
+  --curated-card-cockatoo-height: 124px;
+  --curated-card-cockatoo-radius: 8px;
+  --curated-card-rabbit-width: 132.86px;
+  --curated-card-rabbit-height: 158px;
+  --curated-card-rabbit-radius: 8px;
+  --curated-card-ferret-width: 103.61px;
+  --curated-card-ferret-height: 123px;
+  --curated-card-ferret-radius: 8px;
+  --curated-card-macaw-width: 137.07px;
+  --curated-card-macaw-height: 163px;
+  --curated-card-macaw-radius: 8px;
+  --curated-float-macaw-left: 14%;
+  --curated-float-bottom-cards-top: 72%;
+  --curated-float-snake-right: 24%;
+  --curated-card-snake-width: 108.02px;
+  --curated-card-snake-height: 129px;
+  --curated-card-snake-radius: 8px;
+  /* Curated gallery float positions (desktop ≥992px) */
+  --curated-cockatoo-heading-gap: 2rem;
+  --curated-content-padding-top: calc(var(--curated-card-cockatoo-height) + var(--curated-cockatoo-heading-gap) + 1rem);
+  --curated-content-padding-bottom: 9rem;
+  --curated-float-emu-top: 10%;
+  --curated-float-emu-left: 4%;
+  --curated-float-cockatoo-top: 7.15rem;
+  --curated-float-cockatoo-left: calc(50% - var(--curated-card-cockatoo-width) / 2 + 1.5rem);
+  --curated-float-rabbit-top: 3%;
+  --curated-float-rabbit-right: 11%;
+  --curated-scene-min-height: 48rem;
+  --curated-scene-padding-bottom: 6rem;
+
+  /* Plan your visit — Figma card 542×636 */
+  --plan-visual-width: 33.875rem;
+  --plan-visual-height: 39.75rem;
+  --plan-visual-blue-height: 13rem;
+  --plan-media-height: 27.25rem;
+  --plan-visual-radius: 1rem;
+  --plan-map-card-width: 30.125rem;
+  --plan-map-card-height: 11.8125rem;
+  --plan-map-card-radius: 0.75rem;
+  --plan-map-card-edge-gap: calc((var(--plan-visual-width) - var(--plan-map-card-width)) / 2);
+  --plan-map-card-overlap: 4rem;
+  --plan-map-card-padding: 1.25rem 1.5rem;
+  --plan-map-logo-height: 7.25rem;
+  --plan-map-btn-size: 3.25rem;
+  --plan-map-link-gap: 0.5rem;
+  --plan-heading-margin-bottom: clamp(1.5rem, 3vw, 2.5rem);
+  --plan-info-row-padding: clamp(1rem, 2vw, 1.25rem);
+  --plan-info-divider-width: 75%;
+  --plan-grid-gap: clamp(2rem, 4vw, 3rem);
+  /* Tickets — Figma card 287×448 at 1280px */
+  --tickets-card-width: 17.9375rem;
+  --tickets-card-height: 28rem;
+  --tickets-card-radius: 1rem;
+  --tickets-card-padding-x: 1rem;
+  --tickets-card-padding-y: 1rem;
+  --tickets-card-border-color: #000000;
+  --tickets-divider-color: #e8e8e8;
+  --tickets-featured-bg: #316336;
+  --tickets-featured-border-color: color-mix(in srgb, var(--tickets-featured-bg) 82%, black);
+  --tickets-featured-price-divider-color: rgba(255, 255, 255, 0.32);
+  --tickets-price-divider-height: 3.25rem;
+  --tickets-pricing-margin-block: 1rem;
+  --tickets-pricing-padding-block: 1.25rem;
+  --tickets-features-margin-bottom: 1.75rem;
+  --tickets-plan-name-size: 1rem;
+  --tickets-plan-name-line-height: 1.25rem;
+  --tickets-plan-sub-size: 0.75rem;
+  --tickets-plan-sub-line-height: 1rem;
+  --tickets-price-size: 1.875rem;
+  --tickets-price-line-height: 1.975rem;
+  --tickets-price-label-size: 0.75rem;
+  --tickets-price-label-line-height: 1rem;
+  --tickets-feature-size: 0.875rem;
+  --tickets-feature-line-height: 1.625rem;
+  --tickets-feature-letter-spacing: -0.01em;
+  --tickets-cta-size: 0.875rem;
+  --tickets-cta-line-height: 1.25rem;
+  /* Blogs — Figma frame 1194×625, featured card 565×624 */
+  --blogs-section-min-height: 39rem;
+  --blogs-featured-width: 35.3125rem;
+  --blogs-grid-gap: 1.5rem;
+  /* Blogs heading — Figma: PP Mori 72/82, PP Editorial New 76/82 */
+  --blogs-heading-sans-size: var(--about-heading-sans-size);
+  --blogs-heading-serif-size: var(--about-heading-serif-size);
+  --blogs-heading-line-height: var(--about-heading-line-height);
+  --blogs-heading-margin-bottom: 1.5rem;
+  --blogs-card-padding: 0.75rem;
+  --blogs-card-radius: 1rem;
+  --blogs-small-card-image-aspect: 290 / 169;
+  --blogs-featured-content-padding: 0.875rem 1.25rem 1.25rem;
+  --blogs-small-card-content-padding: 0.75rem 1rem 0.875rem;
+  --blogs-small-card-footer-gap: 0.625rem;
+  --blogs-featured-title-size: 1.125rem;
+  --blogs-featured-title-line-height: 1.5rem;
+  --blogs-featured-body-size: 1rem;
+  --blogs-featured-body-line-height: 1.625rem;
+  --blogs-card-title-size: 1rem;
+  --blogs-card-title-line-height: 1.5rem;
+  /* Testimonials — Figma card 372×299 */
+  --testimonial-card-width: 23.25rem;
+  --testimonial-card-height: 18.6875rem;
+  --testimonial-leaf-size: 8.25rem;
+  --testimonial-leaf-right: 1.75rem;
+  --testimonial-leaf-bottom: 0;
+  /* Explore CTA — Figma */
+  --explore-cta-height: 650px;
+  --explore-cta-min-height: clamp(28rem, 52vh, var(--explore-cta-height));
+  --explore-cta-heading-padding-bottom: 4.5rem;
+  --explore-cta-heading-offset-y: 0rem;
+  --explore-cta-card-translate-y: 52%;
+  --explore-cta-card-width: 36.5625rem;
+  --explore-cta-card-height: 60.625rem;
+  --explore-cta-card-padding: 1.875rem;
+  --explore-cta-card-gap: 0.625rem;
+  --explore-cta-video-label-gap: 1.25rem;
+  --explore-cta-card-radius: 0.9375rem;
+  --explore-cta-card-bg: #222222;
+  --explore-cta-form-width: 31.5625rem;
+  --explore-cta-form-min-height: 36.9375rem;
+  --explore-cta-form-gap: 1.25rem;
+  --explore-cta-input-height: 3rem;
+  --explore-cta-input-border: #a6a6a6;
+  --explore-cta-input-padding-x: 1.25rem;
+  /* Footer — Figma link columns 615×234 */
+  --footer-columns-width: 38.4375rem;
+  --footer-columns-gap: 2.5rem;
+  --footer-list-gap: 0.75rem;
+  --footer-heading-gap: 0.75rem;
+  --footer-logo-width: 21.625rem;
+  --footer-brand-max-width: 35.3125rem;
+  --footer-brand-gap: 1.5rem;
+  --footer-logo-trim-bottom: 2.9375rem;
+  --footer-brand-margin-top: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --nav-book-btn-padding-x: 1.125rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  :root {
+    --hero-next-offset-bottom: clamp(2rem, 5vh, 3rem);
+    --nav-book-btn-padding-x: 1.375rem;
+  }
+}
+
+@media (max-width: 479px) {
+  :root {
+    --section-padding-x: 16px;
+  }
+}
+
+@media (max-width: 1023px) {
+  :root {
+    --logo-width: clamp(11.5rem, 28vw, 14.5rem);
+    --header-bar-height: 4.5rem;
+    --explore-cta-card-translate-y: 35%;
+  }
+}
+
+@media (orientation: landscape) and (max-height: 500px) {
+  :root {
+    --hero-next-width: 14rem;
+    --hero-next-offset-bottom: 0.5rem;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  :root {
+    --about-heading-sans-size: 3rem;
+    --about-heading-serif-size: 3.25rem;
+    --about-heading-line-height: 3.5rem;
+    --about-body-size: 0.9375rem;
+
+    --curated-heading-sans-size: 3rem;
+    --curated-heading-sans-line-height: 2.875rem;
+    --curated-heading-serif-size: 3.25rem;
+    --curated-heading-serif-line-height: 2.875rem;
+    --curated-body-size: 0.875rem;
+    --curated-body-line-height: 1.4rem;
+
+    --hero-title-size: 3rem;
+    --hero-title-line-height: 3.5rem;
+    --hero-subtitle-size: 3.25rem;
+    --hero-description-size: 0.875rem;
+    --hero-description-line-height: 1.35rem;
+
+    --about-stat-value-size: 2.5rem;
+    --about-stat-label-size: 1.0625rem;
+
+    --tickets-plan-name-size: 0.875rem;
+    --tickets-price-size: 1.5rem;
+    --tickets-feature-size: 0.75rem;
+
+    --blogs-featured-title-size: 0.9375rem;
+    --blogs-featured-body-size: 0.875rem;
+    --blogs-card-title-size: 0.875rem;
+    --blogs-heading-sans-size: 3rem;
+    --blogs-heading-serif-size: 3.25rem;
+    --blogs-heading-line-height: 3.5rem;
+  }
+}
